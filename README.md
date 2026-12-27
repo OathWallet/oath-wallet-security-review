@@ -1,5 +1,14 @@
 # Oath Wallet security review
 
+Oath’s maintainers commissioned this **Codex-led review** of the public wallet source.
+The review is **in progress**. Findings and tests apply to the source revisions and environments named in each report. This work does not provide independent certification.
+
+[Review report](review/REPORT.md) · [Findings](findings) · [Coverage](scope/inventory.json) · [Checklist](review/ACCEPTANCE.md) · [Test runs](https://github.com/OathWallet/oath-wallet-security-review/actions) · [Latest wallet releases](https://github.com/OathWallet/oath-wallet/releases)
+
+**Review target:** [Oath Wallet 5.0.2 (104)](https://github.com/OathWallet/oath-wallet/releases/tag/v5.0.2-build104), released source commit `7ffd0f449c3312d9fafd01eda59c6b9eb813f9ca`. Apple approval was confirmed on 5 November 2026. [Publication status for build 104](review/CURRENT-PUBLICATION.md) distinguishes that release from the exact source commits tested in this review. The build-104 series began at `0b1b4aeabf01d03bc417f00d4eb022a5bb0c049d`; its inventory and historical results remain pinned. [Review series and validation](review/RELEASE-5.0.2-104.md) · [Pinned source manifest](scope/source.json) · [Historical build-103 checkpoints](review/RELEASE-5.0.1-103.md).
+
+## Review checkpoints
+
 Checkpoint 40 adds 66 passing local and GitHub production-vault assertions, with zero skips, for delayed authentication, PIN changes, cancellation and wallet/account binding. Removing session-generation checks in a disposable copy causes exactly two expected failures on both hosts. Sixteen source/range dispositions remain partial, including separate source-only EVM/GRDB, Solana and swap traces. The terminal GitHub artifact, source inputs and every assertion log are hash-verified. No new app defect or app change is claimed. [Evidence and remaining scope](review/LATE-AUTHENTICATION.md).
 
 Checkpoint 39 adds 27 passing local and GitHub Solana/TON message-signing methods, with zero skips, and one expected failure when TON domain binding is deliberately removed. Five source/range dispositions remain partial; no new app vulnerability or app change is claimed. The terminal GitHub artifact and every case log are hash-verified. [Exact evidence and limitations](review/MESSAGE-DOMAINS.md).
@@ -62,20 +71,6 @@ Build 104 checkpoint 12 adds nine passing database-journal methods, including co
 Build 104 checkpoint 11 adds six passing activation/bootstrap-authority host methods and an expected failing bootstrap-key mutation. Two application files gain scoped partial source review; full app integration remains open. [Results and remaining gaps](review/NEAR-MULTISIG-ACTIVATION.md).
 
 Build 104 checkpoint 10 adds six passing staged-submission host methods and an expected failing request-binding mutation. The preceding paired native-contract GitHub replay is now downloaded and verified. [Scope and remaining gaps](review/NEAR-MULTISIG-LIFECYCLE.md).
-
-
-This is a **maintainer-commissioned, Codex-led security review** of the public
-Oath Wallet source code. Results apply only to the revisions and test
-environments identified in each report. This review does not provide
-independent certification or guarantee the absence of vulnerabilities.
-
-**Current application release:** [Oath Wallet 5.0.2 (104)](https://github.com/OathWallet/oath-wallet/releases/tag/v5.0.2-build104), released source commit `7ffd0f449c3312d9fafd01eda59c6b9eb813f9ca`. Apple approval was confirmed on 5 November 2026. [Current publication status](review/CURRENT-PUBLICATION.md) distinguishes that release from the exact source commits tested in this review. The build-104 series began at `0b1b4aeabf01d03bc417f00d4eb022a5bb0c049d`; its inventory and historical results remain pinned. [Review series and validation](review/RELEASE-5.0.2-104.md) · [Pinned source manifest](scope/source.json) · [Historical build-103 checkpoints](review/RELEASE-5.0.1-103.md).
-
-**The whole-wallet review is not complete.** Test success does not turn
-outstanding source into reviewed source. Consult the [report](review/REPORT.md),
-[coverage ledger](scope/inventory.json), [findings](findings), and
-[Actions runs](https://github.com/OathWallet/oath-wallet-security-review/actions) and
-[acceptance checklist](review/ACCEPTANCE.md) together.
 
 **Build 104 checkpoint 9.** A native-only SDK mock ABI repair makes contract rejections testable on the pinned compiler. The identical 20-method fixture changes from nine valid passes/ten abort blockers/one invalid fixture pass to eighteen valid passes/two invalid fixture passes; both bad inherited tests remain excluded. A member-admission mutation causes exactly four failures. GitHub also passed the independent multisig vectors and verifier controls, with downloaded hashes verified. [Paired evidence and remaining scope](review/NEAR-CONTRACT-REJECTIONS.md).
 

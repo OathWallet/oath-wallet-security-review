@@ -71,7 +71,7 @@ Build 104 checkpoint 11 adds six passing activation/bootstrap-authority host met
 Build 104 checkpoint 10 adds six passing staged-submission host methods and an expected failing request-binding mutation. The preceding paired native-contract GitHub replay is now downloaded and verified. [Scope and remaining gaps](NEAR-MULTISIG-LIFECYCLE.md).
 
 
-> Current application release: [5.0.2 (104)](CURRENT-PUBLICATION.md). The [review series](RELEASE-5.0.2-104.md) retains exact source pins. Publication status does not extend test or review coverage to untested commits.
+> Release covered by this review series: [5.0.2 (104)](CURRENT-PUBLICATION.md). The [review series](RELEASE-5.0.2-104.md) retains exact source pins. See [wallet releases](https://github.com/OathWallet/oath-wallet/releases) for newer versions.
 
 **Review series: 5.0.2 (104).** The series began during prerelease review of the source
 including the public repairs through PR #77. Build 104 has its own source
