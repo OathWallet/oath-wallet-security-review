@@ -1,6 +1,6 @@
 # Token artwork, source references and bundled assets
 
-> Current audit target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
+> Review target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
 
 The public app calls the artwork decoder for downloaded data and data read from its disk cache (ArtworkLoader.swift, lines 192 and 266 at the current pin). ArtworkURLTransport uses an ephemeral session without cookies or credential storage, validates both request and redirect targets, checks HTTP results, and enforces an 8 MiB limit while reading the stream. The SVG parser imposes tighter byte, XML nesting, node-count, expanded-size, and path-depth limits. Checks on byte count alone cannot bound how many shapes a reference graph creates. Hostname policy, DNS resolution, alternative raster decoder behavior, CSS parsing, disk races and package-wide cancellation are outside the verified scope of this checkpoint.
 

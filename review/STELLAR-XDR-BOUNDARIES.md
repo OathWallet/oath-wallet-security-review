@@ -1,6 +1,6 @@
 # Stellar contract-call envelope decoding
 
-> Current audit target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
+> Review target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
 
 The public WalletConnect initializer parses a peer's XDR before presenting the transaction. This subreview follows the binary path into the pinned Soneso Swift SDK at `b5dac0a6e8ff312d597c9a3b4269b03131d66e0d`. The source pin, compiler-input trace and adversarial tests are distinct evidence.
 

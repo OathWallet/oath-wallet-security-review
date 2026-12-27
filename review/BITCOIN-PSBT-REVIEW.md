@@ -1,6 +1,6 @@
 # Bitcoin connection requests and partially signed transactions
 
-> Current audit target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
+> Review target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
 
 The public BitcoinConnectRequest initializer reads a bounded peer payload, checks the selected method and chain identifier, binds the account, and validates parameters for the selected method. When a saved request returns through Codable, validate() encodes and runs the initializer again, then checks equality. Address parsing uses the selected Bitcoin network. A testnet-formatted address can be mapped to a corresponding owned mainnet script when matching the negotiated account. The connection does not get a new signing key from that change of address encoding.
 

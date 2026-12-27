@@ -1,6 +1,6 @@
 # Scalar arithmetic in the pinned secp256k1 package
 
-> Current audit target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
+> Review target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
 
 The Swift package revision is `e70a10e036a55fffea31568f0af92d69b6d449cd`. We compiled the actual scalar headers from its normal and ZKP source trees with native 128-bit, emulated 128-bit and 64-bit wide multiplication. Each run enabled internal verification and the undefined-behavior sanitizer. The release compiler trace contains the normal tree's four-limb representation. The other configurations give portable cross-checks.
 

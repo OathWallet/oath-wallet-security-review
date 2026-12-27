@@ -1,6 +1,6 @@
 # Bitcoin fee failover diagnostic fixture
 
-> Current audit target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
+> Review target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
 
 At application commit `d0c6b3a73ec794d7b768bb71454ba17c0063af98`, the full Bitcoin package run executed 328 cases. One failed two assertions, 267 passed and 60 opted out. The fee quote itself matched the expected 2,000 atomic units per 1,000 virtual bytes. The assertions that failed expected an invalid-quote diagnostic and a fallback diagnostic. Five subsequent isolated runs of the original case passed. The full failure remains in the evidence. [Original test and assertions](https://github.com/devdasx/oath-wallet/blob/d0c6b3a73ec794d7b768bb71454ba17c0063af98/Packages/OathBitcoin/Tests/OathBitcoinTests/UTXOFeeProviderTests.swift#L15-L42).
 

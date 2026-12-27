@@ -1,6 +1,6 @@
 # Electrum two-factor recovery and cosigner identity
 
-> Current audit target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
+> Review target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
 
 Electrum’s original two-factor wallets use the first twelve words for one cosigner and the remaining words for a second. Later twelve-word two-factor seeds use separate hardened branches. The upstream TrustedCoin implementation selects the scheme from the original words. Normalizing the entire phrase first can remove spaces between Chinese, Japanese or Korean characters, changing which scheme is selected. Oath’s earlier recovery screen also passed the compacted phrase to the wallet engine. In the encrypted-vault test this returned an invalid-phrase error.
 

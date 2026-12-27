@@ -1,6 +1,6 @@
 # From the private-key field to the BDK decoder
 
-> Current audit target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
+> Review target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
 
 The public app trims input, checks the network choice, delegates UTXO input to that network's decoder, and holds the resulting scalar and extended-key data in its protected wallet model. It supports Bitcoin x/y/z versions, Litecoin-specific aliases and Dogecoin-specific versions; Bitcoin Cash uses Bitcoin version bytes. These inputs may share a scalar but a different chain code, depth or derivation path produces a different wallet.
 

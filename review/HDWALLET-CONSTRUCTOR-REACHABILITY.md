@@ -1,6 +1,6 @@
 # Follow-up: HDWallet seed-size constructor reachability
 
-> Current audit target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
+> Review target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
 
 Application: `02a6e8ab66c7629dcb9dd36637c683457e821d98`.
 Upstream source: Wallet Core 4.8.4,

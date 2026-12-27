@@ -1,6 +1,6 @@
 # Build 103 custody and handoff source checks
 
-> Current audit target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
+> Review target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
 
 The source revision for this review is `c7acd23bb139864a40273f405d18b479589d2b20`. File coverage in this note applies to that tag. Post-release changes have their own evidence.
 

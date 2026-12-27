@@ -1,6 +1,6 @@
 # TRON send, signature and recovery review
 
-> Current audit target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
+> Review target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
 
 Source target: `27fcf5f58f6169e1a40fb6afced883bc736d124d`, whose tree matches
 public merge `99742291d6124fd2628bbf1653ec0ba5f121456f`. This increment did not

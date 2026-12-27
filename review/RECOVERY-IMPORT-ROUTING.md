@@ -1,6 +1,6 @@
 # How the recovery importer resolves typed and scanned input
 
-> Current audit target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
+> Review target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
 
 A BIP39 checksum, an Electrum version prefix and an aezeed envelope identify different properties of the same text. A version prefix alone can match a public payment address or the text of a URL. Conversely, one valid aezeed can also have a valid BIP39 checksum. Running a detector without preserving what the user intended can select a different wallet.
 

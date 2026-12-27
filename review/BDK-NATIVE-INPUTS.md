@@ -1,6 +1,6 @@
 # Reproducing the arm64 iOS Bitcoin library
 
-> Current audit target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
+> Review target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
 
 The independently rebuilt **BDK Swift 3.1.1 arm64 iOS static library** matched the distributed 130,068,584-byte file. Both have SHA-256 `b5106bc00a27ee1b4fc828c8be21c56224557ab4f163d6c11fb0d71f3a6bf8ec`. All 902 archive members, their order and the archive symbol index are covered by that full-file comparison. The published input came from the XCFramework ZIP verified against the pinned Swift package checksum. The rebuild started from BDK FFI commit `1c5f4863c6a53cc9d063d34c4e13c91fea5c58de`, its Cargo lockfile and Rust 1.90.0. The public runner used macOS 15.8.2, Xcode 16.4, iOS SDK 18.5 and iOS 15 as the minimum target. [Exact matching job](https://github.com/devdasx/oath-wallet-security-review/actions/runs/41364730943/job/125022367243) · [Job and artifact identity](../evidence/native-inputs/oath52-evidence/bdk-matched/identity.json) · [Member hashes](../evidence/native-inputs/oath52-evidence/bdk-matched/comparison.json).
 

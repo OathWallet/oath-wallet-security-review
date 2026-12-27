@@ -1,6 +1,6 @@
 # Token-search refresh ordering: fixture repair
 
-> Current audit target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
+> Review target: [5.0.2 (104) prerelease](RELEASE-5.0.2-104.md). Earlier results below retain their original tested versions and commits; they are not retroactively tests of build 104.
 
 The exact build 103 GitHub host run failed `testOldRefreshCannotReplaceNewWalletNetworkResults`: its first assertion saw an empty result list instead of Ethereum. The later wallet-switch assertion did not fail. The original report and log remain in the final [baseline CI snapshot](../evidence/5.0.1-build103/ci-artifacts-checkpoint9.json), including its failed status. This is a confirmed test synchronization defect, not a confirmed wallet vulnerability.
 
